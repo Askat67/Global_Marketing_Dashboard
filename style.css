@@ -1,0 +1,30 @@
+.main-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minimax(300px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+.card{
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0,0.05);
+}
+.progress-container{
+    background: #dfe6e9;
+    height: 12px;
+    border-radius: 6px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+.progress-fill{
+    height: 100%;
+    background: linear-gradient(90deg, #0984e3, #6c5ce7);
+    width: 0%;
+    transition: width 1s ease-in-out;
+}
+.card-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
